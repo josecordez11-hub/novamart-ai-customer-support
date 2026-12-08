@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaMart Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="brand">
+        ✦ nova<span style="color:#c6c5d9">mart</span>
+        <small>ADMIN CONSOLE</small>
+    </div>
+
+    <div class="section">WORKSPACE</div>
+
+    <nav class="nav">
+        <button class="active" data-page="overview">▦ &nbsp; Overview</button>
+        <button data-page="tickets">▤ &nbsp; Support tickets <b>4</b></button>
+        <button data-page="products">◇ &nbsp; Products & inventory</button>
+        <button data-page="orders">▣ &nbsp; Orders</button>
+        <button data-page="reports">▥ &nbsp; Reports & analytics</button>
+    </nav>
+
+    <div class="profile">
+        ◉ &nbsp; Admin User
+        <br>
+        <span style="color:#888aa5;margin-left:22px">Administrator</span>
+    </div>
+
+</aside>
+
+<main class="main">
+
+<header class="top">
+    Workspace / <strong id="crumb">Overview</strong>
+    <span class="online" id="apiStatus">
+    ● Connecting to database...
+</span>
+</header>
+
+<div class="content">
+
+<!-- OVERVIEW PAGE -->
+<section class="pages active" id="overview">
+
+    <div class="heading">
+        <div>
+            <div class="eyebrow">SUNDAY, DECEMBER 6, 2026</div>
+            <h1>Good afternoon, Admin ✦</h1>
+            <p>Here's what's happening with your store today.</p>
+        </div>
+
+        <button class="btn" onclick="alert('Report export will be connected later.')">
+            ↓ &nbsp; Export report
+        </button>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <div class="label">Total orders</div>
+            <div class="number">128</div>
+            <div class="change">↗ 12.8% <span style="color:#aaa">vs. last month</span></div>
+        </article>
+
+        <article class="card">
+            <div class="label">Total customers</div>
+            <div class="number">86</div>
+            <div class="change">↗ 8.2% <span style="color:#aaa">vs. last month</span></div>
+        </article>
+
+        <article class="card">
+            <div class="label">Revenue</div>
+            <div class="number">₱84,250</div>
+            <div class="change">↗ 6.4% <span style="color:#aaa">vs. last month</span></div>
+        </article>
+
+        <article class="card">
+            <div class="label">Open tickets</div>
+            <div class="number">4</div>
+            <div style="font-size:10px;color:#dc9951">
+                ● Needs attention · 2 high priority
+            </div>
+        </article>
+
+    </div>
+
+    <div class="grid">
+
+        <section class="panel">
+            <h2>Sales overview</h2>
+            <div class="sub">Revenue performance over time</div>
+
+            <div class="chart-total">
+                ₱32,480
+                <span class="change" style="font:600 10px 'DM Sans'">
+                    ↗ 9.6%
+                </span>
+            </div>
+
+            <div class="sub">compared to previous week</div>
+
+            <div class="chart">
+                <svg viewBox="0 0 700 170" preserveAspectRatio="none">
+
+                    <defs>
+                        <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+                            <stop stop-color="#7165e8" stop-opacity=".25"/>
+                            <stop offset="1" stop-color="#7165e8" stop-opacity="0"/>
+                        </linearGradient>
+                    </defs>
+
+                    <path
+                        d="M0 135 C70 130 75 105 145 120 S210 130 260 85 S330 110 380 70 S455 85 500 50 S580 65 620 30 S670 40 700 12 L700 170 L0 170Z"
+                        fill="url(#g)"
+                    />
+
+                    <path
+                        d="M0 135 C70 130 75 105 145 120 S210 130 260 85 S330 110 380 70 S455 85 500 50 S580 65 620 30 S670 40 700 12"
+                        fill="none"
+                        stroke="#7165e8"
+                        stroke-width="3"
+                    />
+
+                </svg>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;color:#aaa;font-size:9px;margin-top:9px">
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Inventory alerts</h2>
+            <div class="sub">Products that need attention</div>
+
+            <div class="stockrow">
+                <div class="thumb">♫</div>
+                <div>
+                    <div class="stockname">Bluetooth Headphones</div>
+                    <div class="stockid">PROD-003</div>
+                </div>
+                <div class="stocknum">
+                    <strong>8 left</strong>
+                    Low stock
+                </div>
+            </div>
+
+            <div class="stockrow">
+                <div class="thumb">▭</div>
+                <div>
+                    <div class="stockname">24-inch Monitor</div>
+                    <div class="stockid">PROD-004</div>
+                </div>
+                <div class="stocknum">
+                    <strong>5 left</strong>
+                    Low stock
+                </div>
+            </div>
+
+            <div class="stockrow">
+                <div class="thumb">ϟ</div>
+                <div>
+                    <div class="stockname">USB-C Charger</div>
+                    <div class="stockid">PROD-005</div>
+                </div>
+                <div class="stocknum" style="color:#df7777">
+                    <strong>0 left</strong>
+                    Out of stock
+                </div>
+            </div>
+
+            <div class="stockrow">
+                <div class="thumb">⌨</div>
+                <div>
+                    <div class="stockname">Blue Keyboard</div>
+                    <div class="stockid">PROD-006</div>
+                </div>
+                <div class="stocknum" style="color:#42a77e">
+                    <strong>9 left</strong>
+                    In stock
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <section class="panel recent">
+
+        <div class="panelhead">
+            <div>
+                <h2>Recent support tickets</h2>
+                <div class="sub">Stay on top of customer requests</div>
+            </div>
+
+            <a class="link" href="#" onclick="showPage('tickets');return false">
+                View all tickets →
+            </a>
+        </div>
+
+        <div class="tablewrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>TICKET</th>
+                        <th>CUSTOMER</th>
+                        <th>ISSUE TYPE</th>
+                        <th>PRIORITY</th>
+                        <th>STATUS</th>
+                        <th>DATE</th>
+                    </tr>
+                </thead>
+
+                <tbody id="recentRows"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+</section>
+
+<!-- SUPPORT TICKETS PAGE -->
+<section class="pages" id="tickets">
+
+    <div class="heading">
+        <div>
+            <div class="eyebrow">CUSTOMER CARE</div>
+            <h1>Support tickets</h1>
+            <p>Manage customer concerns and keep every request moving.</p>
+        </div>
+
+        <button class="btn" onclick="renderTickets()">↻ Refresh tickets</button>
+    </div>
+
+    <div class="cards" style="margin-bottom:17px">
+
+        <div class="card">
+            <div class="label">All tickets</div>
+            <div class="number" id="allN">4</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Open</div>
+            <div class="number" id="openN">3</div>
+        </div>
+
+        <div class="card">
+            <div class="label">In review</div>
+            <div class="number" id="reviewN">1</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Resolved</div>
+            <div class="number" id="resolvedN">0</div>
+        </div>
+
+    </div>
+
+    <section class="panel">
+
+        <h2>All tickets</h2>
+        <div class="sub">Review, filter, and update customer requests.</div>
+
+        <div class="tickettools">
+
+            <input
+                id="search"
+                placeholder="Search tickets..."
+                oninput="renderTickets()"
+            >
+
+            <select id="status" onchange="renderTickets()">
+                <option value="">All statuses</option>
+                <option>Open</option>
+                <option>In Review</option>
+                <option>Resolved</option>
+                <option>Rejected</option>
+            </select>
+
+            <select id="priority" onchange="renderTickets()">
+                <option value="">All priorities</option>
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+        </div>
+
+        <div class="tablewrap">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>TICKET ID</th>
+                        <th>CUSTOMER</th>
+                        <th>ISSUE</th>
+                        <th>PRIORITY</th>
+                        <th>STATUS</th>
+                        <th>CREATED</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody id="ticketRows"></tbody>
+            </table>
+
+        </div>
+
+        <div class="foot">
+            Preview records only · PostgreSQL and n8n connection will be added next.
+        </div>
+
+    </section>
+
+</section>
+
+
+<!-- PRODUCTS PAGE -->
+<section class="pages" id="products">
+
+    <div class="heading">
+        <div>
+            <div class="eyebrow">CATALOG MANAGEMENT</div>
+            <h1>Products & inventory</h1>
+            <p>Monitor stock levels and organize your product catalog.</p>
+        </div>
+        <button class="btn primary" onclick="loadProducts()">
+            ↻ Refresh Products
+        </button>
+    </div>
+
+    <!-- INVENTORY SUMMARY -->
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-label">Total Products</div>
+            <div class="stat-value" id="productTotal">0</div>
+            <div class="stat-note">Registered products</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">In Stock</div>
+            <div class="stat-value" id="productInStock">0</div>
+            <div class="stat-note">Available products</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">Low Stock</div>
+            <div class="stat-value" id="productLowStock">0</div>
+            <div class="stat-note">1–5 units remaining</div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-label">Out of Stock</div>
+            <div class="stat-value" id="productOutStock">0</div>
+            <div class="stat-note">No available units</div>
+        </div>
+    </div>
+
+    <!-- PRODUCT TABLE -->
+    <div class="panel">
+        <div class="panel-head">
+            <div>
+                <h2>Product catalog</h2>
+                <p class="sub">Live product records from PostgreSQL</p>
+            </div>
+        </div>
+
+        <div class="filters">
+            <input
+                type="text"
+                id="productSearch"
+                placeholder="Search product name or ID..."
+            >
+
+            <select id="productCategory">
+                <option value="">All Categories</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Electronics">Electronics</option>
+            </select>
+
+            <select id="productStockFilter">
+                <option value="">All Stock Levels</option>
+                <option value="available">In Stock</option>
+                <option value="low">Low Stock</option>
+                <option value="out">Out of Stock</option>
+            </select>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product ID</th>
+                        <th>Product Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Inventory Status</th>
+			<th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="productRows">
+                    <tr>
+                        <td colspan="6">Loading products...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div id="productMessage" class="sub" style="padding:15px 0"></div>
+    </div>
+
+</section>
+
+
+<!-- ORDERS PAGE -->
+<section class="pages" id="orders">
+
+    <div class="heading">
+        <div>
+            <div class="eyebrow">ORDER MANAGEMENT</div>
+            <h1>Orders</h1>
+            <p>Track customer orders and fulfillment status.</p>
+        </div>
+    </div>
+
+    <section class="panel" style="text-align:center;padding:75px 20px">
+        <h2>Order management is coming soon</h2>
+        <p class="sub">
+            This section will connect to your PostgreSQL orders table.
+        </p>
+    </section>
+
+</section>
+
+<!-- REPORTS PAGE -->
+<section class="pages" id="reports">
+
+    <div class="heading">
+        <div>
+            <div class="eyebrow">BUSINESS INSIGHTS</div>
+            <h1>Reports & analytics</h1>
+            <p>Understand store performance with clear business metrics.</p>
+        </div>
+    </div>
+
+    <section class="panel" style="text-align:center;padding:75px 20px">
+        <h2>Analytics will be added later</h2>
+        <p class="sub">
+            Reports will use real orders, revenue, ticket, and inventory data.
+        </p>
+    </section>
+
+</section>
+
+</div>
+</main>
+
+<!-- TICKET DETAILS MODAL -->
+<div class="modal" id="modal">
+
+    <div class="dialog">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <div class="eyebrow">TICKET DETAILS</div>
+
+        <h2 id="modalTitle"></h2>
+
+        <div id="details"></div>
+
+        <label for="newStatus">Update ticket status</label>
+
+        <select id="newStatus">
+            <option>Open</option>
+            <option>In Review</option>
+            <option>Resolved</option>
+            <option>Rejected</option>
+        </select>
+
+        <p style="color:#999;font-size:10px">
+            Preview only: changes are not saved to the database yet.
+        </p>
+
+        <button class="btn" onclick="saveStatus()">Save status</button>
+
+    </div>
+</div>
+
+
+<!-- EDIT PRODUCT MODAL -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Edit Product</h2>
+            <button type="button" onclick="closeProductEditor()">×</button>
+        </div>
+
+        <div class="form-group">
+            <label>Product ID</label>
+            <input type="text" id="editProductId" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Product Name</label>
+            <input type="text" id="editProductName" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Price (₱)</label>
+            <input
+                type="number"
+                id="editProductPrice"
+                min="0"
+                step="0.01"
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Stock Quantity</label>
+            <input
+                type="number"
+                id="editProductStock"
+                min="0"
+                step="1"
+            >
+        </div>
+
+        <div id="productEditMessage" class="sub"></div>
+
+        <div class="modal-actions">
+            <button class="btn" onclick="closeProductEditor()">
+                Cancel
+            </button>
+
+            <button
+                class="btn primary"
+                id="saveProductButton"
+                onclick="saveProductChanges()"
+            >
+                Save Changes
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

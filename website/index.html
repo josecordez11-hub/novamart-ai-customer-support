@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaMart | Customer Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>NovaMart</h1>
+        <span>Customer Support Center</span>
+    </header>
+
+    
+<main class="container">
+
+    <!-- Initial Customer Form -->
+    <section class="support-card" id="customerFormSection">
+        <h2>How can we help you?</h2>
+        <p>Submit your inquiry and our AI assistant will help you.</p>
+
+        <form id="supportForm">
+            <label for="customer_id">Customer ID</label>
+            <input type="text" id="customer_id" placeholder="e.g. CUST-001" required>
+
+            <label for="customer_name">Full Name</label>
+            <input type="text" id="customer_name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="message">Your Inquiry</label>
+            <textarea id="message" placeholder="How can we help you?" rows="5" required></textarea>
+
+            <button type="submit" id="submitBtn">Start Conversation</button>
+        </form>
+    </section>
+
+    <!-- Conversation Section -->
+    <section class="chat-card" id="chatSection" hidden>
+
+        <div class="chat-header">
+            <div>
+                <h2>NovaMart Support</h2>
+                <span>AI Customer Assistant</span>
+            </div>
+            <span class="online-status">● Online</span>
+        </div>
+
+        <div class="customer-info" id="customerInfo"></div>
+
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+        </div>
+
+        <form id="replyForm" class="reply-form">
+            <input
+                type="text"
+                id="replyInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="replyBtn">Send</button>
+        </form>
+
+        <div id="chatError" class="error"></div>
+
+    </section>
+
+</main>
+
+
+    <footer>
+        © 2026 NovaMart. Customer Support Portal.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

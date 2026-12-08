@@ -1,3 +1,4 @@
+
 -- ==========================================
 -- NOVAMART DATABASE SCHEMA
 -- PostgreSQL

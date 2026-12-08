@@ -47,6 +47,26 @@ The system uses n8n as its automation backend, OpenAI API for AI-powered inquiry
 - Support ticket records
 - SQL-based database operations
 
+## Project Screenshots
+
+### Admin Dashboard
+![Admin Overview](screenshots/admin_overview.png)
+
+### Support Ticket Management
+![Support Tickets](screenshots/admin_supportticket.png)
+
+### Product Inventory Management
+![Product Inventory](screenshots/admin_inventory.png)
+
+### Customer Interface
+![Customer Interface](screenshots/customer_interface.png)
+
+### Customer Support
+![Customer Support](screenshots/customer_support.png)
+
+### NovaMart Workflow
+![Customer Support](screenshots/novamart_workflow.png)
+
 ## Technology Stack
 
 | Technology | Purpose |

@@ -1,0 +1,42 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# API keys and credentials
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# n8n and local configuration
+.n8n/
+.n8n-backup/
+*.sqlite
+*.sqlite3
+
+# Docker and local database data
+postgres-data/
+pgdata/
+database/data/
+
+# Dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+logs/
+
+# Local backups
+*-backup.html
+*.bak
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
